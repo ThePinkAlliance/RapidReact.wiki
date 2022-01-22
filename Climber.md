@@ -3,7 +3,7 @@ The climber will start parked the limit-switch in the parked position will be us
 # Rules
 - the climber cannot extend any further then 16 inches outside of the base.
 
-# One Module
+# Module
 - Dual Solenoid (x1)
 - Pneumatic Piston (x1)
 - Falcon 500 (x3)
