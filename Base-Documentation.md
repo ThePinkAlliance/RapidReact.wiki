@@ -1,5 +1,3 @@
-## Base Documentation
-
 ### `.drive(ChassisSpeeds speed)`
 This method requires `ChassisSpeeds` as the argument this will set the drivetrain speed to the specified speeds.
 
