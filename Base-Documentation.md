@@ -1,4 +1,4 @@
-### Links
+## Links
 [Falcon 500 Docs](https://robotics.choate.edu/wp-content/uploads/2020/01/Falcon500UserGuide-20191101.pdf)
 
 ### `.drive(ChassisSpeeds speed)`
@@ -39,6 +39,19 @@ m_base.setStates(states);
 ### `.getChassisSpeeds()`
 returns `ChassisSpeeds` class with the `vx`, `vy`, `omega` data
 
+#### Example
 ```java
 ChassisSpeeds currentSpeeds = m_base.getChassisSpeeds();
+```
+
+### `.resetOdometry()`
+the reset odometry class is useful for resetting current position before auto start's or for path's that require the current robot position being reset.
+
+[Wpilib geometry classes](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/geometry/pose.html?highlight=pose2d)
+
+#### Example
+```java
+Pose2d startPose = new Pose2d(x, y, new Rotation2D(0));
+
+m_base.resetOdometry(startPose)
 ```
