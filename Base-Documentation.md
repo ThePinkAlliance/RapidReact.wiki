@@ -45,7 +45,7 @@ ChassisSpeeds currentSpeeds = m_base.getChassisSpeeds();
 ```
 
 ### `.resetOdometry(Pose2d pose)`
-the reset odometry class is useful for resetting current position before auto start's or for path's that require the current robot position being reset.
+the reset odometry class is useful for resetting current position to a desired one before autonomous run's or for path's that require the current robot position being reset.
 
 [Wpilib geometry classes](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/geometry/pose.html?highlight=pose2d)
 
