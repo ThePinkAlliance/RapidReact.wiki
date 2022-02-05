@@ -35,3 +35,10 @@ Base m_base = new Base();
 SwerveModuleState[] moduleStates = kinematics.toSwerveModuleStates(speeds);
 m_base.setStates(states);
 ```
+
+### `.getChassisSpeeds()`
+returns `ChassisSpeeds` class with the `vx`, `vy`, `omega` data
+
+```java
+ChassisSpeeds currentSpeeds = m_drive.getChassisSpeeds();
+```
