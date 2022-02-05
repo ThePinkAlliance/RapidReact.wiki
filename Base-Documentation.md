@@ -40,5 +40,5 @@ m_base.setStates(states);
 returns `ChassisSpeeds` class with the `vx`, `vy`, `omega` data
 
 ```java
-ChassisSpeeds currentSpeeds = m_drive.getChassisSpeeds();
+ChassisSpeeds currentSpeeds = m_base.getChassisSpeeds();
 ```
