@@ -55,3 +55,15 @@ Pose2d startPose = new Pose2d(x, y, new Rotation2D(0));
 
 m_base.resetOdometry(startPose)
 ```
+
+### `.getPose()`
+This returns the current x, y and rotation of the robot in a `Pose2d` class.
+
+#### Example
+```java
+Pose2d robotPose = m_base.getPose();
+
+robotPose.getX();
+robotPose.getY();
+robotPose.getRotation();
+```
