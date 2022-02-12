@@ -32,6 +32,7 @@ SwerveDriveKinematics m_kinematics = new SwerveDriveKinematics(
 
 ChassisSpeeds speed = new ChassisSpeeds(0, 0, 0);
 Base m_base = new Base();
+
 SwerveModuleState[] moduleStates = kinematics.toSwerveModuleStates(speeds);
 m_base.setStates(states);
 ```
